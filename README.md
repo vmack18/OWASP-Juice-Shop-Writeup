@@ -1,7 +1,7 @@
 # OWASP-Juice-Shop
 Penetration testing write-up for OWASP Juice Shop.
 
-<img src="../screenshot/JuiceShop_Logo.png" width="500px">
+<img src="../screenshot/JuiceShop_Logo.png" alt="scoreboard" width="500px">
 
 # OWASP Juice Shop Setup & Installation via Aptitude (Kali Linux Native)
 
