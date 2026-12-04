@@ -75,7 +75,9 @@ Because the customer feedback frontend restricts the star rating slider from 1 t
 ---
 
 ## Screenshot
+<img src="../screenshot/Zero_Stars.png" alt="scoreboard" width="500px">
 
+---
 ### 🧠 Technical Explanation
 
 The front-end user interface restricted star inputs using slider constraints (1–5), but the underlying server-side API endpoint (`/api/Feedbacks/`) lacked proper boundary checks.
